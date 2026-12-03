@@ -5489,5 +5489,428 @@
     "mega": true,
     "image": "./assets/pokemon/champions-hd/baxcalibur-mega.png",
     "megaDebut": "ZA DLC"
+  },
+  {
+    "id": "grumpig",
+    "dex": 326,
+    "name": "噗噗豬",
+    "en": "Grumpig",
+    "types": [
+      "超能力"
+    ],
+    "generation": 3,
+    "speed": 80,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/grumpig.png"
+  },
+  {
+    "id": "flygon",
+    "dex": 330,
+    "name": "沙漠蜻蜓",
+    "en": "Flygon",
+    "types": [
+      "地面",
+      "龍"
+    ],
+    "generation": 3,
+    "speed": 100,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/flygon.png"
+  },
+  {
+    "id": "zangoose",
+    "dex": 335,
+    "name": "貓鼬斬",
+    "en": "Zangoose",
+    "types": [
+      "一般"
+    ],
+    "generation": 3,
+    "speed": 90,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/zangoose.png"
+  },
+  {
+    "id": "seviper",
+    "dex": 336,
+    "name": "飯匙蛇",
+    "en": "Seviper",
+    "types": [
+      "毒"
+    ],
+    "generation": 3,
+    "speed": 65,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/seviper.png"
+  },
+  {
+    "id": "kecleon",
+    "dex": 352,
+    "name": "變隱龍",
+    "en": "Kecleon",
+    "types": [
+      "一般"
+    ],
+    "generation": 3,
+    "speed": 40,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/kecleon.png"
+  },
+  {
+    "id": "regirock",
+    "dex": 377,
+    "name": "雷吉洛克",
+    "en": "Regirock",
+    "types": [
+      "岩石"
+    ],
+    "generation": 3,
+    "speed": 50,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/regirock.png"
+  },
+  {
+    "id": "regice",
+    "dex": 378,
+    "name": "雷吉艾斯",
+    "en": "Regice",
+    "types": [
+      "冰"
+    ],
+    "generation": 3,
+    "speed": 50,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/regice.png"
+  },
+  {
+    "id": "registeel",
+    "dex": 379,
+    "name": "雷吉斯奇魯",
+    "en": "Registeel",
+    "types": [
+      "鋼"
+    ],
+    "generation": 3,
+    "speed": 50,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/registeel.png"
+  },
+  {
+    "id": "latias",
+    "dex": 380,
+    "name": "拉帝亞斯",
+    "en": "Latias",
+    "types": [
+      "龍",
+      "超能力"
+    ],
+    "generation": 3,
+    "speed": 110,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/latias.png"
+  },
+  {
+    "id": "latias-mega",
+    "dex": 380,
+    "name": "超級拉帝亞斯",
+    "en": "Mega Latias",
+    "types": [
+      "龍",
+      "超能力"
+    ],
+    "generation": 3,
+    "speed": 110,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": true,
+    "image": "./assets/pokemon/champions-hd/latias-mega.png",
+    "megaDebut": "ORAS"
+  },
+  {
+    "id": "latios",
+    "dex": 381,
+    "name": "拉帝歐斯",
+    "en": "Latios",
+    "types": [
+      "龍",
+      "超能力"
+    ],
+    "generation": 3,
+    "speed": 110,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/latios.png"
+  },
+  {
+    "id": "latios-mega",
+    "dex": 381,
+    "name": "超級拉帝歐斯",
+    "en": "Mega Latios",
+    "types": [
+      "龍",
+      "超能力"
+    ],
+    "generation": 3,
+    "speed": 110,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": true,
+    "image": "./assets/pokemon/champions-hd/latios-mega.png",
+    "megaDebut": "ORAS"
+  },
+  {
+    "id": "porygon-z",
+    "dex": 474,
+    "name": "多邊獸Ｚ",
+    "en": "Porygon-Z",
+    "types": [
+      "一般"
+    ],
+    "generation": 4,
+    "speed": 90,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/porygon-z.png"
+  },
+  {
+    "id": "heatran",
+    "dex": 485,
+    "name": "席多藍恩",
+    "en": "Heatran",
+    "types": [
+      "火",
+      "鋼"
+    ],
+    "generation": 4,
+    "speed": 77,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/heatran.png"
+  },
+  {
+    "id": "heatran-mega",
+    "dex": 485,
+    "name": "超級席多藍恩",
+    "en": "Mega Heatran",
+    "types": [
+      "火",
+      "鋼"
+    ],
+    "generation": 4,
+    "speed": 67,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": true,
+    "image": "./assets/pokemon/champions-hd/heatran-mega.png",
+    "megaDebut": "ZA DLC"
+  },
+  {
+    "id": "regigigas",
+    "dex": 486,
+    "name": "雷吉奇卡斯",
+    "en": "Regigigas",
+    "types": [
+      "一般"
+    ],
+    "generation": 4,
+    "speed": 100,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/regigigas.png"
+  },
+  {
+    "id": "cryogonal",
+    "dex": 615,
+    "name": "幾何雪花",
+    "en": "Cryogonal",
+    "types": [
+      "冰"
+    ],
+    "generation": 5,
+    "speed": 105,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/cryogonal.png"
+  },
+  {
+    "id": "cobalion",
+    "dex": 638,
+    "name": "勾帕路翁",
+    "en": "Cobalion",
+    "types": [
+      "鋼",
+      "格鬥"
+    ],
+    "generation": 5,
+    "speed": 108,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/cobalion.png"
+  },
+  {
+    "id": "terrakion",
+    "dex": 639,
+    "name": "代拉基翁",
+    "en": "Terrakion",
+    "types": [
+      "岩石",
+      "格鬥"
+    ],
+    "generation": 5,
+    "speed": 108,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/terrakion.png"
+  },
+  {
+    "id": "virizion",
+    "dex": 640,
+    "name": "畢力吉翁",
+    "en": "Virizion",
+    "types": [
+      "草",
+      "格鬥"
+    ],
+    "generation": 5,
+    "speed": 108,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/virizion.png"
+  },
+  {
+    "id": "regieleki",
+    "dex": 894,
+    "name": "雷吉艾勒奇",
+    "en": "Regieleki",
+    "types": [
+      "電"
+    ],
+    "generation": 8,
+    "speed": 200,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/regieleki.png"
+  },
+  {
+    "id": "regidrago",
+    "dex": 895,
+    "name": "雷吉鐸拉戈",
+    "en": "Regidrago",
+    "types": [
+      "龍"
+    ],
+    "generation": 8,
+    "speed": 80,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/regidrago.png"
+  },
+  {
+    "id": "grafaiai",
+    "dex": 945,
+    "name": "塗標客",
+    "en": "Grafaiai",
+    "types": [
+      "毒",
+      "一般"
+    ],
+    "generation": 9,
+    "speed": 110,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/grafaiai.png"
+  },
+  {
+    "id": "flamigo",
+    "dex": 973,
+    "name": "纏紅鶴",
+    "en": "Flamigo",
+    "types": [
+      "飛行",
+      "格鬥"
+    ],
+    "generation": 9,
+    "speed": 90,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/flamigo.png"
+  },
+  {
+    "id": "dondozo",
+    "dex": 977,
+    "name": "吃吼霸",
+    "en": "Dondozo",
+    "types": [
+      "水"
+    ],
+    "generation": 9,
+    "speed": 35,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/dondozo.png"
+  },
+  {
+    "id": "tatsugiri",
+    "dex": 978,
+    "name": "米立龍",
+    "en": "Tatsugiri",
+    "types": [
+      "龍",
+      "水"
+    ],
+    "generation": 9,
+    "speed": 82,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": false,
+    "image": "./assets/pokemon/champions-hd/tatsugiri.png"
+  },
+  {
+    "id": "tatsugiri-mega",
+    "dex": 978,
+    "name": "超級米立龍",
+    "en": "Mega Tatsugiri",
+    "types": [
+      "龍",
+      "水"
+    ],
+    "generation": 9,
+    "speed": 92,
+    "fullyEvolved": true,
+    "available": true,
+    "mega": true,
+    "image": "./assets/pokemon/champions-hd/tatsugiri-mega.png",
+    "megaDebut": "ZA DLC"
   }
 ]

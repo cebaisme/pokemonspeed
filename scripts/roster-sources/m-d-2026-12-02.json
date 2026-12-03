@@ -1,0 +1,164 @@
+[
+  {
+    "id": "grumpig",
+    "dex": 326,
+    "speed": 80,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/326.png"
+  },
+  {
+    "id": "flygon",
+    "dex": 330,
+    "speed": 100,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/330.png"
+  },
+  {
+    "id": "zangoose",
+    "dex": 335,
+    "speed": 90,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/335.png"
+  },
+  {
+    "id": "seviper",
+    "dex": 336,
+    "speed": 65,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/336.png"
+  },
+  {
+    "id": "kecleon",
+    "dex": 352,
+    "speed": 40,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/352.png"
+  },
+  {
+    "id": "regirock",
+    "dex": 377,
+    "speed": 50,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/377.png"
+  },
+  {
+    "id": "regice",
+    "dex": 378,
+    "speed": 50,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/378.png"
+  },
+  {
+    "id": "registeel",
+    "dex": 379,
+    "speed": 50,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/379.png"
+  },
+  {
+    "id": "latias",
+    "dex": 380,
+    "speed": 110,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/380.png"
+  },
+  {
+    "id": "latias-mega",
+    "dex": 380,
+    "speed": 110,
+    "image": "https://www.serebii.net/legendsz-a/pokemon/380-m.png"
+  },
+  {
+    "id": "latios",
+    "dex": 381,
+    "speed": 110,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/381.png"
+  },
+  {
+    "id": "latios-mega",
+    "dex": 381,
+    "speed": 110,
+    "image": "https://www.serebii.net/legendsz-a/pokemon/381-m.png"
+  },
+  {
+    "id": "porygon-z",
+    "dex": 474,
+    "speed": 90,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/474.png"
+  },
+  {
+    "id": "heatran",
+    "dex": 485,
+    "speed": 77,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/485.png"
+  },
+  {
+    "id": "heatran-mega",
+    "dex": 485,
+    "speed": 67,
+    "image": "https://www.serebii.net/legendsz-a/pokemon/485-m.png"
+  },
+  {
+    "id": "regigigas",
+    "dex": 486,
+    "speed": 100,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/486.png"
+  },
+  {
+    "id": "cryogonal",
+    "dex": 615,
+    "speed": 105,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/615.png"
+  },
+  {
+    "id": "cobalion",
+    "dex": 638,
+    "speed": 108,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/638.png"
+  },
+  {
+    "id": "terrakion",
+    "dex": 639,
+    "speed": 108,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/639.png"
+  },
+  {
+    "id": "virizion",
+    "dex": 640,
+    "speed": 108,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/640.png"
+  },
+  {
+    "id": "regieleki",
+    "dex": 894,
+    "speed": 200,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/894.png"
+  },
+  {
+    "id": "regidrago",
+    "dex": 895,
+    "speed": 80,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/895.png"
+  },
+  {
+    "id": "grafaiai",
+    "dex": 945,
+    "speed": 110,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/945.png"
+  },
+  {
+    "id": "flamigo",
+    "dex": 973,
+    "speed": 90,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/973.png"
+  },
+  {
+    "id": "dondozo",
+    "dex": 977,
+    "speed": 35,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/977.png"
+  },
+  {
+    "id": "tatsugiri",
+    "dex": 978,
+    "speed": 82,
+    "image": "https://www.serebii.net/pokemonhome/pokemon/978.png"
+  },
+  {
+    "id": "tatsugiri-mega",
+    "dex": 978,
+    "speed": 92,
+    "image": "https://www.serebii.net/legendsz-a/pokemon/978-m.png"
+  }
+]

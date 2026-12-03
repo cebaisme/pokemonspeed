@@ -270,5 +270,167 @@
     "sourcePage": "https://wiki.52poke.com/wiki/宝可梦列表（Champions）",
     "format": "PNG",
     "url": "https://assets.pokeos.com/pokemon/games/champions/876-female.png"
+  },
+  {
+    "id": "grumpig",
+    "file": "champions-hd/grumpig.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/326.png"
+  },
+  {
+    "id": "flygon",
+    "file": "champions-hd/flygon.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/330.png"
+  },
+  {
+    "id": "zangoose",
+    "file": "champions-hd/zangoose.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/335.png"
+  },
+  {
+    "id": "seviper",
+    "file": "champions-hd/seviper.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/336.png"
+  },
+  {
+    "id": "kecleon",
+    "file": "champions-hd/kecleon.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/352.png"
+  },
+  {
+    "id": "regirock",
+    "file": "champions-hd/regirock.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/377.png"
+  },
+  {
+    "id": "regice",
+    "file": "champions-hd/regice.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/378.png"
+  },
+  {
+    "id": "registeel",
+    "file": "champions-hd/registeel.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/379.png"
+  },
+  {
+    "id": "latias",
+    "file": "champions-hd/latias.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/380.png"
+  },
+  {
+    "id": "latias-mega",
+    "file": "champions-hd/latias-mega.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/legendsz-a/pokemon/380-m.png"
+  },
+  {
+    "id": "latios",
+    "file": "champions-hd/latios.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/381.png"
+  },
+  {
+    "id": "latios-mega",
+    "file": "champions-hd/latios-mega.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/legendsz-a/pokemon/381-m.png"
+  },
+  {
+    "id": "porygon-z",
+    "file": "champions-hd/porygon-z.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/474.png"
+  },
+  {
+    "id": "heatran",
+    "file": "champions-hd/heatran.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/485.png"
+  },
+  {
+    "id": "heatran-mega",
+    "file": "champions-hd/heatran-mega.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/legendsz-a/pokemon/485-m.png"
+  },
+  {
+    "id": "regigigas",
+    "file": "champions-hd/regigigas.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/486.png"
+  },
+  {
+    "id": "cryogonal",
+    "file": "champions-hd/cryogonal.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/615.png"
+  },
+  {
+    "id": "cobalion",
+    "file": "champions-hd/cobalion.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/638.png"
+  },
+  {
+    "id": "terrakion",
+    "file": "champions-hd/terrakion.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/639.png"
+  },
+  {
+    "id": "virizion",
+    "file": "champions-hd/virizion.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/640.png"
+  },
+  {
+    "id": "regieleki",
+    "file": "champions-hd/regieleki.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/894.png"
+  },
+  {
+    "id": "regidrago",
+    "file": "champions-hd/regidrago.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/895.png"
+  },
+  {
+    "id": "grafaiai",
+    "file": "champions-hd/grafaiai.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/945.png"
+  },
+  {
+    "id": "flamigo",
+    "file": "champions-hd/flamigo.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/973.png"
+  },
+  {
+    "id": "dondozo",
+    "file": "champions-hd/dondozo.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/977.png"
+  },
+  {
+    "id": "tatsugiri",
+    "file": "champions-hd/tatsugiri.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/pokemonhome/pokemon/978.png"
+  },
+  {
+    "id": "tatsugiri-mega",
+    "file": "champions-hd/tatsugiri-mega.png",
+    "format": "PNG",
+    "url": "https://www.serebii.net/legendsz-a/pokemon/978-m.png"
   }
 ]
